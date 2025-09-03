@@ -6,6 +6,7 @@ from componentes.contenido import mostrar_contenido
 def interface(root):
 
     
+    
     # Cabecera fija
     cabecera = ttk.Frame(root, padding=10, bootstyle="primary")
     cabecera.pack(fill=X)

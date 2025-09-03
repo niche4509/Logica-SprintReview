@@ -18,9 +18,7 @@ from tkinter import messagebox
 
 # conexion.commit()
 # conexion.close()
-
-
-
+ 
 def conectar():
     try:
         conexion = sqlite3.connect("clientes.db")  
